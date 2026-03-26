@@ -1,0 +1,31 @@
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\sah_draw_win.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_zero.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_1.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_2.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_3.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_4.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_5.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_6.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_7.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_8.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_9.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_10.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_11.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_12.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_13.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_14.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_15.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_original.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_jedan_atribut.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_dva_atribut.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_tri_atribut.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_cetiri_atribut.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_svi_atributi.arff
+C:\Users\Acim\eclipse-workspace\Projekat\datasetovi\chess_krk_najbolji_atribut.arff
+--add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.util=ALL-UNNAMED
+--add-opens java.base/java.lang=ALL-UNNAMED 
+--add-opens java.base/java.util=ALL-UNNAMED
+--add-opens java.base/java.lang.reflect=ALL-UNNAMED
+--add-opens java.base/java.security=ALL-UNNAMED
+--add-opens java.base/java.io=ALL-UNNAMED
+--add-exports java.base/sun.security.action=ALL-UNNAMED
